@@ -299,7 +299,7 @@ export default function StudentDetailPage({ params }: PageProps) {
           </div>
 
           <div className="px-5 pb-6 sm:px-8 sm:pb-8">
-            <div className="-mt-12 mb-5 flex items-end justify-between sm:-mt-14">
+            <div className="relative z-10 -mt-12 mb-5 flex items-end justify-between sm:-mt-14">
               {profile.photoUrl ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
